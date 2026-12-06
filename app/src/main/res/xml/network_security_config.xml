@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Cleartext HTTP diizinkan untuk mendukung Base URL Custom AI pada host mana pun (LAN/VPS/localhost). -->
+    <base-config cleartextTrafficPermitted="true" />
+    <!-- Provider AI bawaan tetap wajib HTTPS di level platform Android. -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">api.openai.com</domain>
+        <domain includeSubdomains="true">generativelanguage.googleapis.com</domain>
+        <domain includeSubdomains="true">api.anthropic.com</domain>
+    </domain-config>
+</network-security-config>
